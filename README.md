@@ -2,7 +2,10 @@
 
 A collection of themes for Blender.
 
-The themes are built on Blender 5.2. Versions for older Blender releases are converted with ThemeMate (Our Theme Suite - Addon for Blender) and live in the Older_Versions folder of each theme.
+The themes are built on Blender 5.2.
+Versions for older Blender releases are converted with
+ThemeMate (Our Theme Suite - Addon for Blender) and live
+in the Older_Versions folder of each theme.
 
 ## Structure
 
