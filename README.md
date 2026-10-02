@@ -16,7 +16,12 @@ Variants follow the same layout as the main theme.
 
 ## Installation
 
-Edit > Preferences > Themes > Install, then pick the XML file that matches your Blender version.
+Download ZIP or individual xml file matching your Blender Version.
+
+In Blender:
+1. Go to Edit > Preferences > Themes
+2. Press Install button and select the XML file
+
 
 ## License
 
