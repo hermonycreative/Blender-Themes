@@ -1,0 +1,15 @@
+<bpy>
+  <Theme>
+    <view_3d>
+      <ThemeView3D grid="#404040ff">
+        <space>
+          <ThemeSpaceGradient>
+            <back>
+              <ThemeGradientColors background="#1d2a44ff" />
+            </back>
+          </ThemeSpaceGradient>
+        </space>
+      </ThemeView3D>
+    </view_3d>
+  </Theme>
+</bpy>
