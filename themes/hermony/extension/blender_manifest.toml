@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "hermony"
+name = "HERMONY"
+version = "1.0.2"
+tagline = "Charcoal tones paired with soft grays and muted burgundy accents"
+maintainer = "HERMONY"
+type = "theme"
+
+tags = ["Dark"]
+website = "https://github.com/hermonycreative"
+
+blender_version_min = "5.2.0"
+
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
