@@ -43,7 +43,7 @@ Mark only one stable reference build as **Recommended**. Keep the table in each 
 - Offer standalone XML files as GitHub Release assets with an explicit `.xml` filename. Link download buttons to the exact release asset, not the raw text view, so browsers download XML without suggesting a `.txt` extension.
 - Show **Converted with ThemeMate** beside every converted download and link to [ThemeMate](https://github.com/hermonycreative/ThemeMate).
 - Record the source theme release, source Blender target, converter version where known, exact test version and any known differences.
-- If stable and preview coexist for one target, keep the stable filename and add `_preview` to the separate test filename. Update the table when promoting a preview; do not overwrite the stable download until the preview is accepted.
+- If stable and preview coexist for one target, use separate releases and keep the XML filename unchanged in both. Mark the preview release as a pre-release and label its table row clearly. Do not overwrite the stable download until the preview is accepted.
 - Preserve original extension metadata and package bytes when mirroring an existing published release. Any changed package needs its own release process.
 - Store only actual artifacts; do not add placeholder XML or advertise unverified compatibility.
 
@@ -51,7 +51,9 @@ Mark only one stable reference build as **Recommended**. Keep the table in each 
 
 Each theme has its own changelog. Future Git tags and GitHub Releases should include the theme slug, for example `hermony-v1.0.2`, so releases for different themes remain distinguishable. Use a pre-release tag such as `hermony-v1.0.3-preview.1` for an actual test release.
 
-Attach versioned packages and XML exports to the corresponding release to preserve past downloads. Use names that identify the Blender target, for example `HERMONY_blender-4.5.xml`; include the theme release too when the source release is confirmed. Repository copies remain `HERMONY.xml` in their target folders. Batches with an unrecorded source release may use a dated conversion tag, such as `hermony-conversions-2026-12-15`, instead of assigning an unverified design version. Do not invent a new theme design version solely because the same release has been converted for another Blender target; record conversion revisions in that artifact's notes.
+Keep the XML asset named `<ThemeName>.xml` in every release: Blender derives the installed theme name from the filename. Use a separate release for each Blender target so identical XML filenames can coexist. For HERMONY conversions with an unrecorded source release, use tags such as `hermony-blender-4.5-r1`; `r1` identifies the export revision, not a new theme design version. Once the source design revision is known, include it in the target-specific tag, for example `hermony-v1.0.3-blender-4.5-r1`.
+
+Attach versioned extension packages to their theme release and preserve past downloads. Record the Blender target, source release where known, conversion revision and testing notes in each release. Keep only the recommended original release marked Latest; converted target releases use no release label. Actual test builds use the Pre-release label and a distinct tag. Link each download table row to the exact XML asset in its target release.
 
 ## Add a theme
 
