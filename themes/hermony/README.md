@@ -39,7 +39,7 @@ Python syntax, console text, file browsing and selection states share the same v
 | Blender target | Theme version | Status | Origin | Download |
 | --- | --- | --- | --- | --- |
 | 5.2 reference; extension declares 5.2+ | 1.0.2 | **Stable · Recommended** | **Original** | [Blender Extensions](https://extensions.blender.org/themes/hermony/) · [Extension ZIP](extension/theme-hermony-v1.0.2.zip?raw=1) |
-| 5.2 | 1.0.2 | **Stable** | **Original · unchanged XML from the official package** | [Download XML](downloads/blender-5.2/HERMONY.xml?raw=1) |
+| 5.2 | 1.0.2 | **Stable** | **Original · unchanged XML from the official package** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-v1.0.2/HERMONY.xml) |
 
 The declared 5.2+ compatibility does not mean that a separate build has been tested for every future Blender release. Target-specific previews will be listed separately.
 
