@@ -4,7 +4,7 @@
 
 ## Available
 
-- [Blender 5.2 — HERMONY v1.0.2](blender-5.2/HERMONY.xml?raw=1): original XML, unchanged from the official extension package.
+- [Blender 5.2 — HERMONY v1.0.2](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-v1.0.2/HERMONY.xml): original XML, unchanged from the official extension package.
 
 ## Layout
 
