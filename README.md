@@ -20,7 +20,7 @@ Themes by **HERMONY**, with previews, version-specific downloads and room to exp
 
 A darker take on a familiar workspace. HERMONY pairs charcoal tones with soft grays and muted burgundy accents while retaining much of Blender's default palette.
 
-**v1.0.2** · **Blender 5.2+** · **Stable**
+**v1.0.2 original** · **Blender 5.2+** · **15 converted downloads for older Blender versions**
 
 [**Explore HERMONY →**](themes/hermony/README.md) · [Get it on Blender Extensions](https://extensions.blender.org/themes/hermony/) · [Download Blender 5.2 XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-v1.0.2/HERMONY.xml)
 
@@ -44,7 +44,7 @@ Blender compatibility and theme release numbers are separate: theme **v1.0.2** c
 
 Additional Blender targets can be prepared with [**ThemeMate**](https://github.com/hermonycreative/ThemeMate), our theme suite for Blender. Converted downloads are marked **Converted with ThemeMate**, with their source version and testing status recorded on the theme page.
 
-The finished XML files install as regular Blender themes. **ThemeMate is not required to use them.** Converted HERMONY downloads will appear when they are ready.
+The finished XML files install as regular Blender themes. **ThemeMate is not required to use them.** HERMONY now includes **15 converted XML downloads** for Blender 2.80, 2.90, 3.0, 3.3–3.6, 4.0–4.5, 5.0 and 5.1. [Choose your Blender version](themes/hermony/README.md#more-blender-versions--converted-with-thememate).
 
 ## Installation
 

@@ -51,7 +51,7 @@ Mark only one stable reference build as **Recommended**. Keep the table in each 
 
 Each theme has its own changelog. Future Git tags and GitHub Releases should include the theme slug, for example `hermony-v1.0.2`, so releases for different themes remain distinguishable. Use a pre-release tag such as `hermony-v1.0.3-preview.1` for an actual test release.
 
-Attach versioned packages and XML exports to the corresponding release to preserve past downloads. Use names that identify both versions, for example `HERMONY_v1.0.2_blender-4.5.xml`. Do not invent a new theme design version solely because the same release has been converted for another Blender target; record conversion revisions in that artifact's notes.
+Attach versioned packages and XML exports to the corresponding release to preserve past downloads. Use names that identify the Blender target, for example `HERMONY_blender-4.5.xml`; include the theme release too when the source release is confirmed. Repository copies remain `HERMONY.xml` in their target folders. Batches with an unrecorded source release may use a dated conversion tag, such as `hermony-conversions-2026-12-15`, instead of assigning an unverified design version. Do not invent a new theme design version solely because the same release has been converted for another Blender target; record conversion revisions in that artifact's notes.
 
 ## Add a theme
 
@@ -63,4 +63,4 @@ Attach versioned packages and XML exports to the corresponding release to preser
 
 ## Current library
 
-HERMONY v1.0.2 is mirrored from Blender Extensions. The package SHA-256 is `1ee5ca408595096a8b5468f2791b8d72227a526606a4ace79195782c85e97818`. No converted HERMONY files or separate preview builds are included yet.
+HERMONY v1.0.2 is mirrored from Blender Extensions. The package SHA-256 is `1ee5ca408595096a8b5468f2791b8d72227a526606a4ace79195782c85e97818`. The library also includes 15 HERMONY conversions supplied by the maintainer for Blender 2.80, 2.90, 3.0, 3.3–3.6, 4.0–4.5, 5.0 and 5.1. They are marked **Converted with ThemeMate**; XML validity has been checked, while target-Blender testing and the exact source/converter versions have not been recorded. No separate newer-target preview builds are included.
