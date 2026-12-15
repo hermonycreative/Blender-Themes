@@ -47,9 +47,29 @@ The declared 5.2+ compatibility does not mean that a separate build has been tes
 
 **Your theme. More Blender versions.**
 
-HERMONY builds for Blender versions below 5.2 will be marked **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)**, our theme suite for Blender. Each download will list its exact Blender target, source theme version and testing status.
+These HERMONY versions were **converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)**, our theme suite for Blender. Pick the XML for your Blender version and install it as a regular theme — **no add-on required**.
 
-No converted downloads are available here yet. Once published, they install as regular XML themes — **no add-on required**.
+| Blender target | Origin | Download |
+| --- | --- | --- |
+| 5.1 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-5.1.xml) |
+| 5.0 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-5.0.xml) |
+| 4.5 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-4.5.xml) |
+| 4.4 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-4.4.xml) |
+| 4.3 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-4.3.xml) |
+| 4.2 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-4.2.xml) |
+| 4.1 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-4.1.xml) |
+| 4.0 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-4.0.xml) |
+| 3.6 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-3.6.xml) |
+| 3.5 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-3.5.xml) |
+| 3.4 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-3.4.xml) |
+| 3.3 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-3.3.xml) |
+| 3.0 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-3.0.xml) |
+| 2.90 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-2.90.xml) |
+| 2.80 | **Converted with [ThemeMate](https://github.com/hermonycreative/ThemeMate)** | [Download XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-conversions-2026-12-15/HERMONY_blender-2.80.xml) |
+
+Repository copies are named `HERMONY.xml` inside their Blender-version folders. Direct download filenames include the target version to keep multiple downloads distinguishable; you can install them without renaming.
+
+The files have been checked for valid XML. Testing inside each target Blender version and the precise source release/converter version have not been recorded for this batch.
 
 ### Preview builds
 
@@ -61,7 +81,7 @@ Future test builds for newer Blender targets will appear here with a **Preview**
 
 **Blender Extensions / packaged ZIP:** install from the [official listing](https://extensions.blender.org/themes/hermony/), or download the extension ZIP above and use Blender's **Install from Disk** option.
 
-**XML:** download the file for your Blender target. Open **Edit → Preferences → Themes → Install**, then select `HERMONY.xml`.
+**XML:** download the file for your Blender target. Open **Edit → Preferences → Themes → Install**, then select the downloaded `.xml` file.
 
 ## Release details
 
