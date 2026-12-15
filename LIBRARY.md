@@ -40,6 +40,7 @@ Mark only one stable reference build as **Recommended**. Keep the table in each 
 
 - Keep paths fixed by Blender target rather than moving files into an `Older_Versions` folder.
 - List stable downloads before preview builds.
+- Offer standalone XML files as GitHub Release assets with an explicit `.xml` filename. Link download buttons to the exact release asset, not the raw text view, so browsers download XML without suggesting a `.txt` extension.
 - Show **Converted with ThemeMate** beside every converted download and link to [ThemeMate](https://github.com/hermonycreative/ThemeMate).
 - Record the source theme release, source Blender target, converter version where known, exact test version and any known differences.
 - If stable and preview coexist for one target, keep the stable filename and add `_preview` to the separate test filename. Update the table when promoting a preview; do not overwrite the stable download until the preview is accepted.

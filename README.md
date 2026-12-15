@@ -22,7 +22,7 @@ A darker take on a familiar workspace. HERMONY pairs charcoal tones with soft gr
 
 **v1.0.2** · **Blender 5.2+** · **Stable**
 
-[**Explore HERMONY →**](themes/hermony/README.md) · [Get it on Blender Extensions](https://extensions.blender.org/themes/hermony/) · [Download Blender 5.2 XML](themes/hermony/downloads/blender-5.2/HERMONY.xml?raw=1)
+[**Explore HERMONY →**](themes/hermony/README.md) · [Get it on Blender Extensions](https://extensions.blender.org/themes/hermony/) · [Download Blender 5.2 XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-v1.0.2/HERMONY.xml)
 
 ---
 
