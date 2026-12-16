@@ -6,7 +6,7 @@
 
 Themes by **HERMONY**, with previews, version-specific downloads and room to explore what's next.
 
-[Browse HERMONY](themes/hermony/README.md) · [Meet ThemeMate](https://github.com/hermonycreative/ThemeMate) · [Library guide](LIBRARY.md)
+[Browse HERMONY](themes/hermony/README.md) · [Meet L4VILL3](themes/l4vill3/README.md) · [Meet ThemeMate](https://github.com/hermonycreative/ThemeMate) · [Library guide](LIBRARY.md)
 
 </div>
 
@@ -23,6 +23,18 @@ A darker take on a familiar workspace. HERMONY pairs charcoal tones with soft gr
 **v1.0.2 original** · **Blender 5.2+** · **15 converted downloads for older Blender versions**
 
 [**Explore HERMONY →**](themes/hermony/README.md) · [Get it on Blender Extensions](https://extensions.blender.org/themes/hermony/) · [Download Blender 5.2 XML](https://github.com/hermonycreative/Blender-Themes/releases/download/hermony-v1.0.2/HERMONY.xml)
+
+---
+
+## L4VILL3
+
+**HERMONY’s direct sibling. A mood of its own.**
+
+A new member of the Blender theme family, getting ready for its debut.
+
+**Not released yet — come back soon.**
+
+[**Meet L4VILL3 →**](themes/l4vill3/README.md)
 
 ---
 
@@ -55,3 +67,4 @@ The finished XML files install as regular Blender themes. **ThemeMate is not req
 ## License
 
 Theme files are provided under **GPL-3.0-or-later**. See [LICENSE](LICENSE) and each extension manifest.
+
